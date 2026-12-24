@@ -44,6 +44,9 @@ p, li { max-width: 65ch; }
   display: inline-block; margin-top: .5rem; padding: .7rem 1.2rem;
   background: var(--ink); color: var(--ground); border-radius: 999px; font-weight: 700;
 }
+.soon { text-decoration: none; }
+.soon:hover { color: var(--ground); background: var(--leaf); }
+.note { font-size: .95rem; color: var(--ink-soft); margin-top: .9rem; }
 .facts { list-style: none; padding: 0; margin: 2rem 0 0; display: grid; gap: .9rem; }
 .facts li { background: var(--shell); border: 2px solid var(--line); border-radius: 20px; padding: 1rem 1.2rem; }
 .facts strong { display: block; }
